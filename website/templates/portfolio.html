@@ -1,2 +1,97 @@
-<!-- your html code here -->
-<p>Hello, I'm the portfolio.html</p>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cafés</title>
+
+<style>
+  body {
+    font-family: Arial;
+    background: #f5efe6;
+    padding: 40px;
+    text-align: center;
+  }
+
+  .contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    width: 180px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+
+  /* Hover */
+  .card img:hover {
+    transform: scale(1.1);
+  }
+
+  .card h3 {
+    margin: 10px 0;
+  }
+
+  .boton {
+    margin-top: 10px;
+    padding: 8px;
+    background: #c08a5d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+  }
+
+  .boton:hover {
+    background: #a06f47;
+  }
+
+  .boton.activo {
+    background: green;
+  }
+</style>
+</head>
+
+<body>
+
+<h2>Featured Drinks</h2>
+
+<div class="contenedor">
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG">
+    <h3>Espresso</h3>
+    <button class="boton">Añadir</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Cappuccino_at_Sightglass_Coffee.jpg">
+    <h3>Cappuccino</h3>
+    <button class="boton">Añadir</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Latte_art_3.jpg">
+    <h3>Latte</h3>
+    <button class="boton">Añadir</button>
+  </div>
+
+</div>
+
+<!-- 🔥 Conectar JS -->
+<script src="port.js"></script>
+
+</body>
+</html>
